@@ -6,3 +6,8 @@
 * As a player, I want to be able to see my score and the scores of other players so that I know who is leading and how many points I have earned.
 * As the host of the room, I want to be able to end the game and display the final score so that I can announce the winner and give a recap of the game.
 * As a player, I want to be able to communicate with other players through a chat so that I can give hints or chat while playing.
+* As a player, I want to be able to change my username so that I can personalize my experience during the game.
+* As the host of the room, I want to be able to set a time limit for each round so that the game progresses at a good pace.
+* As a player, I want to be able to see a countdown timer for each round so that I know how much time I have left to guess or draw.
+* As a user, I want to be able to play the game without creating an account so that I can quickly join and play without any hassle.
+* As the host of the room, I want to be able to customize the number of rounds in the game so that I can adjust the game length based on player preferences.
